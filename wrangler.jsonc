@@ -1,0 +1,24 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "akuntasi",
+  "main": "@tanstack/react-start/server-entry",
+  "compatibility_date": "2026-12-08",
+  "compatibility_flags": ["nodejs_compat"],
+  "secrets": {
+    "required": ["MCP_RESOURCE_URL", "CLERK_PUBLISHABLE_KEY", "CLERK_SECRET_KEY"]
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "akuntasi",
+      // Local-only ID. Replace it with the database ID from Wrangler before deploying.
+      "database_id": "00000000-0000-0000-0000-000000000001"
+    }
+  ],
+  "r2_buckets": [
+    {
+      "binding": "TRANSFER_PROOFS",
+      "bucket_name": "akuntasi-transfer-proofs"
+    }
+  ]
+}
